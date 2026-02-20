@@ -42,7 +42,7 @@
     "execa": "8.0.1",
     "fast-glob": "3.3.3",
     "find-up": "7.0.0",
-    "fp-ts": "2.16.9",
+    "fp-ts": "2.16.11",
     "fs-extra": "11.3.0",
     "global-directory": "4.0.0",
     "globby": "11.1.0",
